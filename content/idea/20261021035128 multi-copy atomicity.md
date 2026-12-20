@@ -51,7 +51,7 @@ weaker form, but for brevity will call it simply ``multicopy atomicity''.
 Also see [Will two atomic writes to different locations in different threads always be seen in the same order by other threads? - Stack Overflow](https://stackoverflow.com/questions/27807118/will-two-atomic-writes-to-different-locations-in-different-threads-always-be-see?noredirect=1&lq=1)  
   
 > A core can still observe its own stores early, via store-forwarding.  
-> It's normal to shorten "other multicopy atomic" to just "multicopy atomic", but formally, without the "other", "multicopy atomic" would forbid store-forwarding so _all_ cores including the storing core observe the total order of all stores. This would be a performance disaster so the only kind of multicopy-atomic you see in real life is other-multicopy-atomic.
+> It's normal to shorten "other multicopy atomic" to just "multicopy atomic", but formally, without the "other", "multicopy atomic" would forbid store-forwarding so _all_ cores including the storing core observe the total order of all stores. ==This would be a performance disaster so the only kind of multicopy-atomic you see in real life is other-multicopy-atomic.==
 
 Note that MCA is a property of [[memory consistency model|memory model]], so simply providing [[cache coherence]] does not entail MCA (e.g. Power). So, [[coherence memory model|COH]] (per-location SC) itself is not sufficient for MCA (it does not specify the global order).
 
