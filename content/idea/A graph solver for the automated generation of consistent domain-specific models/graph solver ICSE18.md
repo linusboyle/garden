@@ -26,7 +26,7 @@ Formalism
 
 A metamodel defines the basic structures of a model
 
-![[_private/3. References/Papers/A graph solver for the automated generation of consistent domain-specific models/image.png]]
+![[idea/A graph solver for the automated generation of consistent domain-specific models/image.png]]
 
 WF constraints further restrict valid models of the language by defining additional design rules.
 
@@ -52,6 +52,6 @@ A partial model is represented as a 3-valued logic structure P = $(Obj\_P,I\_P)
 
 一步精化可以被形式化地表示为函数ref: $Obj\_P \rightarrow 2^{Obj\_Q}$，P和Q为精化前和后的partial model。精化要满足对任意$p\_1,p\_2\in Obj\_P,q\_1\in ref(p\_1),q\_2 \in ref(p\_2)$:
 
-![[_private/3. References/Papers/A graph solver for the automated generation of consistent domain-specific models/1_image.png]]
+![[idea/A graph solver for the automated generation of consistent domain-specific models/1_image.png]]
 
 其中$\sqsubseteq$是三值逻辑上的关系：$X\sqsubseteq Y \equiv (X = \frac 1 2) \lor (X = Y)$
