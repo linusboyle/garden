@@ -11,5 +11,5 @@ Ultimate is a program analysis framework. Ultimate consists of several plugins t
 
 Ultimate 套件的环境很难配，至少在国内的网络环境下不太容易，可参考以下心得：
 
-- [[Ultimate 配环境2021]]
+- [[idea/Ultimate 配环境2021]]
 - [[Ultimate 配环境2025]]
