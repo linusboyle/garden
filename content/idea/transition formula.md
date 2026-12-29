@@ -2,6 +2,7 @@
 title: transition formula
 date: 2025-01-20
 tags: 
+aliases:
 ---
 
 A transition formula's free variables range over $V \cup V'$ (as opposed to a [[state formula]]).

@@ -9,6 +9,7 @@ date: 2018-08-26
 license: cc-by-nc-nd
 toc: true
 description: 列举了至c++17标准定义的attribute
+aliases:
 ---
 
 虽然这些特性估计八辈子是用不上了，不过还是记录一下：

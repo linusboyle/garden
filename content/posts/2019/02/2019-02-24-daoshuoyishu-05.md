@@ -11,6 +11,7 @@ license: cc-by-nc-nd
 toc: true
 series: 刀说异数剧评
 description: 第五集：金鳞蟒邪
+aliases:
 ---
 
 **写在前面**

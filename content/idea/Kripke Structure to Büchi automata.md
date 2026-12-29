@@ -2,6 +2,7 @@
 title: Kripke Structure to Büchi automata
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 # Kripke Structure to Büchi automata

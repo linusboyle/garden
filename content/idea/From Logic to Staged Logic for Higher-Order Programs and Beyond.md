@@ -2,6 +2,7 @@
 title: From Logic to Staged Logic for Higher-Order Programs and Beyond
 date: 2025-05-24
 tags: []
+aliases:
 ---
 
 D. Foo, Y. Song, and W.-N. Chin, “Staged Specification Logic for Verifying Higher-Order Imperative Programs,” in _Formal Methods_, A. Platzer, K. Y. Rozier, M. Pradella, and M. Rossi, Eds., Cham: Springer Nature Switzerland, 2025, pp. 501–518. doi: [10.1007/978-3-031-71162-6_26](https://doi.org/10.1007/978-3-031-71162-6_26).

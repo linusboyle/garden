@@ -2,6 +2,7 @@
 title: nontermination overapproximation
 date: 2021-01-28
 tags: 
+aliases:
 ---
 
 # nontermination overapproximation

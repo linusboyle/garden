@@ -12,6 +12,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 本文记录了我运行原生Linux版无冬之夜1的坑和解决办法
+aliases:
 ---
 
 > 注意：本文并不系统，只是随手写一点运行遇到的问题和解决方法。

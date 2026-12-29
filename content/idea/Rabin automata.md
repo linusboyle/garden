@@ -2,6 +2,7 @@
 title: Rabin automata
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 # Rabin automata

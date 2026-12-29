@@ -2,6 +2,7 @@
 title: 在latex中使用minted进行代码高亮
 date: 2022-03-25
 tags: 
+aliases:
 ---
 
 # 在 Latex 中使用minted进行代码高亮

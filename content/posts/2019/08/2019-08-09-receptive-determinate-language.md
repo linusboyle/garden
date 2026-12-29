@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 接受性:Receptive/确定性:Determinate
+aliases:
 ---
 
 在语言学里有Receptive/Expressive Language的说法，大概是说语言本身偏向于理解还是表达。比如，当语言写在书本里，主要供人阅读，那就是接受性（感受性）的；如果是用来和别人交流，那就是表达性的。

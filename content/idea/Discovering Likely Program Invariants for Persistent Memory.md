@@ -14,6 +14,7 @@ authors:
   - Zunchen Huang, Srivatsan Ravi, and Chao Wang
 published at: ASE2024
 zotero url:
+aliases:
 ---
 
 首先，这篇paper里的(likely) program invariant 并不是 通常所说的[[persistent invariant]]，而是PM property。这些属性是程序正确性的必要条件——如果被违反，则程序一定有错误。文章关注的是从PM程序中自动生成这些必要属性，它们主要用于测试和找bug。

@@ -4,6 +4,7 @@ date: 2022-10-10
 tags:
 related:
   - "[[persistent memory verification (primitive idea)]]"
+aliases:
 ---
 
 # Jaaru

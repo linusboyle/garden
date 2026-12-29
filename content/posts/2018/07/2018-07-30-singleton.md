@@ -10,6 +10,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 单例模式的一小段笔记
+aliases:
 ---
 
 上个学期写了个python3解释器，里面抽象语法树的工厂单例是这样实现的：

@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 这篇文章描述了无类型的λ演算系统的语法和操作语义。
+aliases:
 ---
 
 这篇文章描述了无类型的λ演算系统的语法和操作语义。

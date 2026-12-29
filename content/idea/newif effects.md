@@ -2,6 +2,7 @@
 title: newif effects
 date: 2022-03-25
 tags: 
+aliases:
 ---
 
 # \newif effects

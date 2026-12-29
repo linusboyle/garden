@@ -10,6 +10,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 一篇观后感，记录了c++最基础的对象模型:pod,对齐,成员函数的绑定等
+aliases:
 ---
 本文算是[Richard Powell的"Intro to the C++ Object Model"](https://www.youtube.com/watch?v=iLiDezv_Frk)的观后感和笔记，建议大家看一看这个演讲，让人受益匪浅。
 

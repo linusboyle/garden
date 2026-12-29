@@ -2,6 +2,7 @@
 title: Workshop on Program Analysis and Verification
 date: 2025-05-24
 tags: []
+aliases:
 ---
 
 Date: [[2025-05-24]] and [[2025-05-25]] at 中关新园

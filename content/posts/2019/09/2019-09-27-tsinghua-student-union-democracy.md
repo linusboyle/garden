@@ -12,6 +12,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 这篇文章收录了以下文章：1. 清华校园民主建设的道路——兼评《我们为什么不能搞普选》 2. 清华大学学生会主席选举制度述评
+aliases:
 ---
 
 > 写在前面：

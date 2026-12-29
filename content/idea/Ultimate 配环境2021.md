@@ -2,6 +2,7 @@
 title: Ultimate 配环境2021
 date: 2021-06-20
 tags: 
+aliases:
 ---
 
 # Ultimate 配环境2021

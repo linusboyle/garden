@@ -10,6 +10,7 @@ license: cc-by-nc-nd
 toc: true
 series: vim自定义配置
 description: 作为vim进阶的必经之路，学会逐步放弃对插件的依赖和数千行的配置文件，能更好的帮助你打造自己独特的vim
+aliases:
 ---
 
 和emacs用户不一样，用vim的人，大部分人都会装上一大堆插件，然后在vimrc里做相应的配置。有一些经验的人可能会用注释以及marker、fold等，让他们的配置文件尽量整洁。基本上每一个刚开始接触vim的人，都是从抄别人的vimrc开始的。

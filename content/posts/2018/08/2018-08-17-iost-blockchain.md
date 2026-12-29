@@ -8,6 +8,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 记录IOST在清华大学的区块链基础知识讲座
+aliases:
 ---
 
 2018-08-17 IOST 清华大学FIT楼讲座记录

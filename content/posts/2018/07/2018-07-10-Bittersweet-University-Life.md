@@ -9,6 +9,7 @@ date: 2018-07-10
 license: cc-by-nc-nd
 toc: true
 description: a very short speech I delivered in Tsinghua University.
+aliases:
 ---
 
 speech delivered on 2018-07-10

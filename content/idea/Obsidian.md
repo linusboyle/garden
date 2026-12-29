@@ -5,6 +5,7 @@ tags:
   - idea
   - topic
 see also:
+aliases:
 ---
 
 Obsidian is the note editor I'm using right now.

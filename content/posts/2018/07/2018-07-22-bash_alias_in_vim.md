@@ -10,6 +10,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 关于如何在vim中使用bash定义的别名
+aliases:
 ---
 
 在vim里调用外部命令时使用的sh虽然不一定是bash，不过大多数情况下是的。这篇文章讨论linux的情况，在这里sh是bash的软连接。

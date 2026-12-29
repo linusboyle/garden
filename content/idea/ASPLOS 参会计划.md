@@ -2,6 +2,7 @@
 title: ASPLOS 参会计划
 date: 2025-03-29
 tags: []
+aliases:
 ---
 
 ## 交通

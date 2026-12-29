@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 一小段关于linux源码中min和max的正确定义的讨论
+aliases:
 ---
 
 [这篇博客](http://gaomf.cn/2017/10/08/Kernel_min_max_macro/)和以往的对linux源码宏定义的解释不太一样，它所讲解的是这样一段定义：

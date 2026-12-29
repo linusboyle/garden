@@ -2,6 +2,7 @@
 title: Vim
 date: 2025-05-28
 tags: 
+aliases:
 ---
 
 **编辑器之神**

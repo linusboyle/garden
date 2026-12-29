@@ -3,6 +3,7 @@ title: 2LS
 date: 2021-06-20
 tags:
   - tool
+aliases:
 ---
 
 # 2LS

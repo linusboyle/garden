@@ -2,6 +2,7 @@
 title: data wrangling
 date: 2025-02-12
 tags:
+aliases:
 ---
 
 # Data Wrangling

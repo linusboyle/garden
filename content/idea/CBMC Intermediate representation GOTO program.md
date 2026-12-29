@@ -6,6 +6,7 @@ tags:
   - extracted
   - cbmc
 see also:
+aliases:
 ---
 
 ### Intermediate representation: GOTO program

@@ -3,6 +3,7 @@ title: prove nontermination 08
 date: 2021-06-20
 tags:
   - 论文
+aliases:
 ---
 
 # prove nontermination 08

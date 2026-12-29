@@ -11,6 +11,7 @@ tags:
   - 模板
   - 邱奇编码
   - post
+aliases:
 ---
 
 邱奇数（或者说邱奇编码）是什么？这个我并不打算多解释，网上有很多文章已经叙述过了，也带了lua，javascript，haskell等语言的实现。不了解的同学看一看[wiki](https://en.wikipedia.org/wiki/Church_encoding)的解释就能明白，本身不是特别难懂(比起Y不动点是简单多了，lol)。这里用cpp简单的实现一下，因为是静态强类型语言，我暂时还没办法实现幂（需要一点动态语言的特性，至少我是这么理解的）

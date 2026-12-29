@@ -2,6 +2,7 @@
 title: Max-SMT
 date: 2020-01-01
 tags: 
+aliases:
 ---
 
 # Max-SMT

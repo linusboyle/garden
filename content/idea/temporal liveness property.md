@@ -2,6 +2,7 @@
 title: temporal liveness property
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 # temporal liveness property

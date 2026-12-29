@@ -11,6 +11,7 @@ layout: post
 license: cc-by-nc-nd
 toc: true
 description: 介绍严格O(n)时间的选择算法——五取样划分
+aliases:
 ---
 
 前面[介绍过](/2018/11/quicksort-optimization)，若能在严格线性时间内选择出一个足够接近中位数的数，快速排序的时间复杂度在最坏情况下也将保持$O(nlogn)$。同理，如果这样的轴点选取算法存在，那么quickselect也可以改进为线性。

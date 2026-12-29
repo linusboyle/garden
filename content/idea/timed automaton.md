@@ -2,6 +2,7 @@
 title: timed automaton
 date: 2021-10-13
 tags: 
+aliases:
 ---
 
 # timed automaton

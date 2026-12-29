@@ -2,6 +2,7 @@
 title: 基于trace的程序建模
 date: 2021-06-20
 tags: 
+aliases:
 ---
 
 # 程序(program, trace based)

@@ -16,6 +16,7 @@ draft: false
 see also:
   - "[[索引]]"
   - "[[2024-08-31]]"
+aliases:
 ---
 
 [A House Divided](https://foundryvtt.com/packages/house-divided)是FVTT的第一方DND5E模组，也是目前来说规模最大，从各方面而言都最完善的预制冒险。标题直译过来就是「分裂的家族」，我把它翻译成「门楣分殊」。

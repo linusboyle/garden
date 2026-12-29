@@ -3,6 +3,7 @@ title: assume语句
 date: 2025-06-24
 tags: 
 - unsure
+aliases:
 ---
 
 # assume语句

@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 《前汉通俗演义》、《基地边缘》、《Depression Quest》、《Harmonia》、《Cape》、《Masquerade》、《Violet》
+aliases:
 ---
 
 八月份没有读书总结，因为那段时间忙着夏季学期和专项训练，我的确一本书都没好好读。

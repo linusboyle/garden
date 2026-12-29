@@ -2,6 +2,7 @@
 title: Silver Dagger
 date: 2025-04-25
 tags: []
+aliases:
 ---
 
 Don't sing love songs

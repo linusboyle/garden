@@ -2,6 +2,7 @@
 title: semilinear set
 date: 2021-09-10
 tags: 
+aliases:
 ---
 
 # semilinear set

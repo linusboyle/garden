@@ -2,6 +2,7 @@
 title: temporal property
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 使用temporal logic描述的性质，（如果将时间视为线性的）代表的是一组无限的 [[状态|state]] 序列。这些性质也可以被看成是infinite word 上的语言（[[ω-language|omega language]]），从而拥有自动机表示（如果合适）。

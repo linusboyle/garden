@@ -1,5 +1,6 @@
 ---
 title: Non-Volatile Memory
+date: 2023-03-05
 created time: "[[2023-03-05]]"
 tags:
   - idea

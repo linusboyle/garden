@@ -9,6 +9,7 @@ date: 2018-07-03
 license: cc-by-nc-nd
 toc: true
 description: 本文讨论了泛型编程中遍历tuple元素，应用自定义函数对象的方法。实现了针对tuple的for_each函数
+aliases:
 ---
 在c++中遍历元组的基本方法,最终实现传入任意函数对象作用于元组的元素
 

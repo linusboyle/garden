@@ -2,6 +2,7 @@
 title: alternation termination
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 SA'10 Alternation for Termination

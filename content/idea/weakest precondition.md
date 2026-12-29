@@ -2,6 +2,7 @@
 title: weakest precondition
 date: 2025-03-08
 tags: 
+aliases:
 ---
 # weakest precondition
 

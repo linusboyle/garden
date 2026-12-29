@@ -3,6 +3,7 @@ title: FliT A Library for Simple and Efficient Persistent  Algorithms
 date: 2025-05-21
 tags:
   - 论文
+aliases:
 ---
 
 为了避免 [[Non-Volatile Memory|NVM]] 上的Data Race，一种做法是在每个读操作之前都对变量进行 flush 操作（否则，可能出现读到的值还没有被持久化）。

@@ -2,6 +2,7 @@
 title: Streett automata
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 # Streett automata

@@ -2,6 +2,7 @@
 title: Ultimate
 date: 2025-06-24
 tags: 
+aliases:
 ---
 
 # Ultimate

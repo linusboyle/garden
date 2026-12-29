@@ -2,6 +2,7 @@
 title: Entscheidungsproblem
 date: 2021-12-24
 tags:
+aliases:
 ---
 
 Hibert's Entscheidungsproblem

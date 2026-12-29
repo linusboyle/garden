@@ -5,6 +5,7 @@ tags:
 related:
 - [[persistent memory verification]]
 - [[Non-Volatile Memory|NVM]]
+aliases:
 ---
 
 # Yasheme

@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 《家庭史话》《黑暗精灵三部曲》《马桥词典》《钻石花》《饮酒史话》《软件基础》
+aliases:
 ---
 
 1. 张国刚《家庭史话》

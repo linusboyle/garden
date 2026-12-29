@@ -2,6 +2,7 @@
 title: Zettelkasten
 date: 2021-02-23
 tags:
+aliases:
 ---
 
 Zettelkasten is a knowledge management method originally used by Niklas Luhmann. It also refers to a system which follows this method.

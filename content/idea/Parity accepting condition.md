@@ -2,6 +2,7 @@
 title: Parity accepting condition
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 # Parity accepting condition

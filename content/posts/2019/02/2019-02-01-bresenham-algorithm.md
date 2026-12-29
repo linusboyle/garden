@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 介绍Bresenham光栅化直线绘图算法，并给出简单的实现
+aliases:
 ---
 
 ![[bresenham.png]]

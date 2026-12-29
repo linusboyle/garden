@@ -10,6 +10,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 一小段脚本，用来开关静音，同时发送通知。
+aliases:
 ---
 
 个人在i3wm环境写了超多脚本，比如这个静音：

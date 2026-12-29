@@ -2,6 +2,7 @@
 title: disjunctive well-founded transition invariant
 date: 2021-06-20
 tags: 
+aliases:
 ---
 
 # disjunctive  well-founded transition invariant

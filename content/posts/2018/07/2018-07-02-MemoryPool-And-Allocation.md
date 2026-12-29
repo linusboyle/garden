@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 本文简单介绍了c++ new/delete的展开，一些初步的内存分配。实现了单线程固定大小的内存池。
+aliases:
 ---
 
 ## 关键字new、delete的展开

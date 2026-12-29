@@ -11,6 +11,7 @@ date: 2018-06-04
 license: cc-by-nc-nd
 toc: true
 description: 这是本人写作的一篇十分拙劣的小型论文。我认为牡丹亭的故事是完整的，它的伟大不仅在于情感突破了理性的限制，突破生死的界限。还在于最后情感和理性不能调和的结局，透露出的无限悲剧特质。
+aliases:
 ---
 
 <!--![tsinghua](/assets/images/2018/Tsinghua.png)-->

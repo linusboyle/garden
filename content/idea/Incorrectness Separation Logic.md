@@ -4,6 +4,7 @@ date: 2025-09-04
 tags:
   - 错误逻辑
   - logic
+aliases:
 ---
 
 CAV20, *Local Reasoning About the Presence of Bugs: Incorrectness Separation Logic*

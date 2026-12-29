@@ -10,6 +10,7 @@ layout: post
 license: cc-by-nc-nd
 toc: true
 description: 一段很短的笔记，关于编译期的类型
+aliases:
 ---
 
 今天看了看qt里QScopedPointer的实现，类本身很简单，需要注意的地方是由于这是一个智能指针，在创建时需要分配内存（什么？可以是空的？没什么用……）

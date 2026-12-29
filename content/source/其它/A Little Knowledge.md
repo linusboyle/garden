@@ -2,6 +2,7 @@
 title: A Little Knowledge
 date: 2025-02-04
 tags: []
+aliases:
 ---
 
 # A Little Knowledge

@@ -3,6 +3,7 @@ title: Nano Banana 测试
 date: 2025-09-14
 tags: 
 - LLM
+aliases:
 ---
 
 Nano Banana即Gemini-2.5-flash-image

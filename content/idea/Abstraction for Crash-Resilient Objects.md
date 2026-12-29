@@ -9,6 +9,7 @@ see also:
   - "[[Non-Volatile Memory|NVM]]"
 authors:
 zotero url:
+aliases:
 ---
 
 ## Synopsis

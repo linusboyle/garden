@@ -2,6 +2,7 @@
 title: LTL translation to Büchi automata
 date: 2021-01-20
 tags:
+aliases:
 ---
 
 # LTL translation to Büchi automata

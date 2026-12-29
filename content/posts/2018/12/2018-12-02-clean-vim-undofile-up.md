@@ -11,6 +11,7 @@ license: cc-by-nc-nd
 toc: true
 series: vim自定义配置
 description: 简单快捷地清理vim编辑文件储存的undo文件
+aliases:
 ---
 
 vim提供保存修改记录的机制，它可以把文件的修改历史记录在单独的undofile中。这样下一次启动vim进行编辑的时候，不会丢失缓冲区的编辑历史。

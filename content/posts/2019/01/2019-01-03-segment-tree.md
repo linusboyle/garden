@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 新年第一篇，简要介绍一下线段树的通用O(2n)空间实现
+aliases:
 ---
 > 2019年到了，祝愿大家心想事成，万事如意。 :)
 

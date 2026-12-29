@@ -8,6 +8,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: A little bit thinking about the ideal states and whether one should form his/her own one,political or not
+aliases:
 ---
 
 <!--![Tsinghua](/images/2018/Tsinghua.png)-->

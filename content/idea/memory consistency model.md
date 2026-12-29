@@ -1,5 +1,6 @@
 ---
 title: memory consistency model
+date: 2024-02-25
 created time: "[[2024-02-25]]"
 tags:
   - idea

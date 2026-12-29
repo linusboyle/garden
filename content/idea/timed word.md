@@ -2,6 +2,7 @@
 title: timed word
 date: 2021-10-13
 tags:
+aliases:
 ---
 
 # timed word

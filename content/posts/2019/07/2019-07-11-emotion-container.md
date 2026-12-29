@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 因某好友而作
+aliases:
 ---
 
 情感的容器

@@ -10,6 +10,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 据称这是snap的一个老问题，因为无法自动加载apparmor配置而导致的重启后应用全部失效问题。
+aliases:
 ---
 
 很久没有写技术文章了:)

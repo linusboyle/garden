@@ -4,6 +4,7 @@ date: 2023-09-25
 tags:
   - idea
 see also: []
+aliases:
 ---
 
 1. [[2023-06-05]]: Moody Blues' [[Days of Future Passed]] Prog Rock/Symphonic Pop

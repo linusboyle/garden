@@ -2,6 +2,7 @@
 title: Aboue Me
 date: 2025-02-04
 tags: []
+aliases:
 ---
 
 Hi.

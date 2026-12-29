@@ -1,6 +1,8 @@
 ---
 title: 密林掩映的小径
 date: 2025-01-19
+tags:
+aliases:
 ---
 
 一个稀疏平常的日子，正适宜漫步在重峦叠嶂的虚拟世界。在这罗网密布的森林，你偶然发现了一座不起眼的[[数字花园|花园]]藏在荫翳中。看起来[[个人简介|主人]]此刻身在别处，不常打理这个草木蔓生的地方，因为此处无疑被建筑地毫无章法。只是细看之下，倒也能发觉一丝整饬的痕迹。
@@ -13,28 +15,28 @@ date: 2025-01-19
 <!-- QueryToSerialize: Table without id file.mday as 修剪时间, file.link as 链接  From "idea" Sort file.mtime desc Limit 20 -->
 <!-- SerializedQuery: Table without id file.mday as 修剪时间, file.link as 链接  From "idea" Sort file.mtime desc Limit 20 -->
 
-| 修剪时间              | 链接                                                                                                                   |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------- |
-| December 24, 2026 | [[20261220102724 TensorLean]]                                                     |
-| December 20, 2026 | [[20261021035128 multi-copy atomicity]]                                 |
-| November 27, 2026 | [[Persistency semantics of the Intel-x86 architecture]] |
-| November 26, 2026 | [[20261126101103 本雅明：历史哲学论纲]]                                                     |
-| November 25, 2026 | [[CXL]]                                                                                                 |
-| November 13, 2026 | [[SMT]]                                                                                                 |
-| November 12, 2026 | [[20261011024416 dream job]]                                                       |
-| October 25, 2026  | [[x86 persistency instructions]]                                               |
-| October 25, 2026  | [[memory barrier]]                                                                           |
-| October 25, 2026  | [[Persist Instructions]]                                                               |
-| October 25, 2026  | [[Intel Optane DIMMs]]                                                                   |
-| October 25, 2026  | [[memory consistency model]]                                                       |
-| October 25, 2026  | [[20260821024532 缓存一致性与内存模型的关系]]                                               |
-| October 25, 2026  | [[cache coherence]]                                                                         |
-| October 25, 2026  | [[coherence memory model]]                                                           |
-| October 25, 2026  | [[20261019082827 SWMR]]                                                                 |
-| October 24, 2026  | [[持久内存与缓存的关系]]                                                                                   |
-| October 24, 2026  | [[20260318044720 CXL 3.0 内存共享实现与落地进展]]                                   |
-| October 24, 2026  | [[coherence]]                                                                                     |
-| October 24, 2026  | [[20261024090058 阅读一个人]]                                                               |
+| 修剪时间              | 链接                                                                                                       |
+| ----------------- | -------------------------------------------------------------------------------------------------------- |
+| December 29, 2026 | [[dynamite]]                                                                           |
+| December 29, 2026 | [[git的Unicode显示]]                                                                 |
+| December 29, 2026 | [[disjunctive well-founded transition invariant]] |
+| December 29, 2026 | [[data wrangling]]                                                               |
+| December 29, 2026 | [[assume语句]]                                                                           |
+| December 29, 2026 | [[alternation termination]]                                             |
+| December 29, 2026 | [[Yasheme]]                                                                             |
+| December 29, 2026 | [[idea/Zettelkasten.md\|Zettelkasten]]                                                                   |
+| December 29, 2026 | [[Workshop on Program Analysis and Verification]] |
+| December 29, 2026 | [[WebDAV API]]                                                                       |
+| December 29, 2026 | [[Vim]]                                                                                     |
+| December 29, 2026 | [[Ultimate 配环境2025]]                                                           |
+| December 29, 2026 | [[Ultimate]]                                                                           |
+| December 29, 2026 | [[Ultimate 配环境2021]]                                                           |
+| December 29, 2026 | [[Typst]]                                                                                 |
+| December 29, 2026 | [[Tagging Software]]                                                           |
+| December 29, 2026 | [[Thinkbook Toggle Backlight 背光开关]]                             |
+| December 29, 2026 | [[Streett automata]]                                                           |
+| December 29, 2026 | [[Specifying and Verifying Persistent Libraries]] |
+| December 29, 2026 | [[Spotify]]                                                                             |
 <!-- SerializedQuery END -->
 
 

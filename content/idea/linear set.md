@@ -2,6 +2,7 @@
 title: linear set
 date: 2021-09-10
 tags: 
+aliases:
 ---
 
 # linear set

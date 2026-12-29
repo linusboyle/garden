@@ -2,6 +2,7 @@
 title: Knaster–Tarski theorem
 date: 2025-09-07
 tags: 
+aliases:
 ---
 
 For a given complete [[lattice]] $(L, \sqsubseteq)$, function $f : L \rightarrow L$ is monotonic if $x \sqsubseteq y \implies f (x) \sqsubseteq f (y)$.  Knaster–Tarski theorem states that the set of fixed point of $f$ in $L$ forms a complete [[lattice]].

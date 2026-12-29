@@ -2,6 +2,7 @@
 title: Literature Note
 date: 2025-05-28
 tags: []
+aliases:
 ---
 
 在 [[idea/Zettelkasten|Zettelkasten]] 中，代表原始材料（书籍，电影等等……）的笔记，其中为以自己的话转述的材料内容记录或总结。

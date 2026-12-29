@@ -2,6 +2,7 @@
 title: dynamite
 date: 2021-06-20
 tags: 
+aliases:
 ---
 
 Dynamite is the termination/nontermination analysis tool described in [[dynamic termination and nontermination analysis]]. 

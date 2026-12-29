@@ -2,6 +2,7 @@
 title: Last.fm
 date: 2025-05-02
 tags: []
+aliases:
 ---
 
 Music Scrobble service

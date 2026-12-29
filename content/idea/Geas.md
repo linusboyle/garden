@@ -2,6 +2,7 @@
 title: Geas
 date: 2025-02-25
 tags: []
+aliases:
 ---
 
 > A geis or geas (pl. geasa) is an idiosyncratic taboo, whether of obligation or prohibition, similar to being under a vow or curse, yet the observance of which can also bring power and blessings. It is also used to mean specifically a spell prohibiting some action. Geasa are common in Irish and Scottish folklore and mythology, as well as in modern English-language fantasy fiction. - Wikipedia

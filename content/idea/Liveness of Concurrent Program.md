@@ -2,6 +2,7 @@
 title: Liveness of Concurrent Program
 date: 2025-01-20
 tags: 
+aliases:
 ---
 
 # [[liveness property|Liveness]] of Concurrent Program

@@ -8,6 +8,7 @@ tags:
   - post
 description: 关于戏曲发展和艺术的一些不完全的笔记
 draft: true
+aliases:
 ---
 
 ## 戏曲表演艺术的起源和发展

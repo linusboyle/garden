@@ -1,5 +1,6 @@
 ---
 title: HMC Model checking for hardware memory models
+date: 2024-02-25
 created time: "[[2024-02-25]]"
 tags:
   - idea

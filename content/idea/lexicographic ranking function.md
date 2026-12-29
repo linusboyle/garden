@@ -2,6 +2,7 @@
 title: lexicographic ranking function
 date: 2021-06-20
 tags: 
+aliases:
 ---
 
 **Lexicographic ranking function** is a ranking function into ordinals.

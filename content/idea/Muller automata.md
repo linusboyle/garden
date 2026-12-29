@@ -2,6 +2,7 @@
 title: Muller automata
 date: 2021-01-20
 tags: 
+aliases:
 ---
 
 # Muller automata

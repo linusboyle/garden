@@ -2,6 +2,7 @@
 title: Hybrid automaton
 date: 2021-11-22
 tags:
+aliases:
 ---
 
 # Hybrid automaton

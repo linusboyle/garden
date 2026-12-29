@@ -3,6 +3,7 @@ title: KMP
 date: 2025-08-29
 tags:
   - dsa
+aliases:
 ---
 
 # KMP 算法

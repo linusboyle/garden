@@ -5,6 +5,7 @@ tags:
   - idea
 see also:
   - "[[模型检测]]"
+aliases:
 ---
 
 # LTL model checking

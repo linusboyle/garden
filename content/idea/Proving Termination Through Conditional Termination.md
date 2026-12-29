@@ -2,6 +2,7 @@
 title: Proving Termination Through Conditional Termination
 date: 2021-01-20
 tags:
+aliases:
 ---
 
 Borralleras, Cristina, Marc Brockschmidt, Daniel Larraz, Albert Oliveras, Enric Rodríguez-Carbonell, and Albert Rubio. ‘Proving Termination Through Conditional Termination’. In _Tools and Algorithms for the Construction and Analysis of Systems_, edited by Axel Legay and Tiziana Margaria, 99–117. Lecture Notes in Computer Science. Berlin, Heidelberg: Springer, 2017. [https://doi.org/10.1007/978-3-662-54577-5_6](https://doi.org/10.1007/978-3-662-54577-5_6).

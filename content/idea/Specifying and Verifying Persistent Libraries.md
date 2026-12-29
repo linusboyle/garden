@@ -12,6 +12,7 @@ see also:
   - "[[The Path to Durable Linearizability]]"
 authors:
 zotero url:
+aliases:
 ---
 
 These primitives are often used to implement higher-level abstractions, packaged into persistent libraries, i.e. collections of data structures that must guarantee to preserve their contents after a power failure.

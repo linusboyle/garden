@@ -5,6 +5,7 @@ tags:
   - idea
   - 一阶理论
 see also:
+aliases:
 ---
 
 # theory of reals

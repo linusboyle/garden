@@ -2,6 +2,7 @@
 title: Spotify
 date: 2023-06-05
 tags: []
+aliases:
 ---
 
 # Spotify

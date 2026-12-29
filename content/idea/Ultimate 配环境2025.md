@@ -2,6 +2,7 @@
 title: Ultimate 配环境2025
 date: 2025-06-20
 tags:
+aliases:
 ---
 
 总所周知，Ultimate的环境很难配。这主要是官方[构建指南](https://github.com/ultimate-pa/ultimate/wiki/Installation)缺失了一些步骤：

@@ -9,6 +9,7 @@ tags:
 license: cc-by-nc-nd
 toc: true
 description: 描述了三种不同复杂度的算法来解决这一问题，虽然并不清楚这一应用的实际意义
+aliases:
 ---
 
 对于一个固定长度的整数，如果要统计其二进制表示中1的数目，应该如何实现？

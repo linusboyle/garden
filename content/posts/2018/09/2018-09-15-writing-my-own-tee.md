@@ -9,6 +9,7 @@ tags:
   - linux
   - tee
   - post
+aliases:
 ---
 ## tee
 

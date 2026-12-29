@@ -4,6 +4,7 @@ date: 2025-09-11
 tags:
 authors:
   - Amy Lowell
+aliases:
 ---
 
 Patterns

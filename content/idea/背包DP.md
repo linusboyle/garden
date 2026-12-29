@@ -4,6 +4,7 @@ date: 2025-08-22
 tags:
   - dsa
   - dp
+aliases:
 ---
 
 # 背包DP

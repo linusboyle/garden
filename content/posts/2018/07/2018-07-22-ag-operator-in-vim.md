@@ -11,6 +11,7 @@ license: cc-by-nc-nd
 toc: true
 series: vim自定义配置
 description: 通过自定义ag操作符实现快速搜索
+aliases:
 ---
 
 vim内置的grep命令会搜索一个正则表达式，并将结果输出到quickfix。

@@ -7,6 +7,7 @@ tags:
   - post
 layout: post
 description: 三张关于宋代类似于原始掌中戏的图画记录。
+aliases:
 ---
 
 ![[puppet3.jpg]]
