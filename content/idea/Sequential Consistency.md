@@ -1,4 +1,5 @@
 ---
+title: Sequential Consistency
 date: 2024-03-16
 tags:
   - idea

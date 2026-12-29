@@ -1,4 +1,5 @@
 ---
+title: Silver Blade
 date: 2025-04-25
 release year:
 tags:

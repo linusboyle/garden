@@ -1,4 +1,5 @@
 ---
+title: CBMC 内部树状数据结构表示
 date: 2023-03-23
 tags:
   - idea

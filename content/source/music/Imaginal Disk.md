@@ -1,4 +1,5 @@
 ---
+title: Imaginal Disk
 date: 2025-01-04
 release year: 2024
 tags:

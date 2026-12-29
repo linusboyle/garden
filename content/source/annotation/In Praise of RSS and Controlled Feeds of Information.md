@@ -1,4 +1,5 @@
 ---
+title: In Praise of RSS and Controlled Feeds of Information
 date: 2020-01-01
 tag:
 - annotation

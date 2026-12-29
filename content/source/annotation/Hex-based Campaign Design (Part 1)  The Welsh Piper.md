@@ -1,4 +1,5 @@
 ---
+title: Hex-based Campaign Design (Part 1)  The Welsh Piper
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: Structuring Encounter Tables, Amended & Restated – Papers & Pencils
 date: 2020-01-01
 tag:
 - annotation

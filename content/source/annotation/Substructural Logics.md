@@ -1,4 +1,5 @@
 ---
+title: Substructural Logics
 date: 2020-01-01
 tag:
 - annotation

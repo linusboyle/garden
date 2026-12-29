@@ -1,4 +1,5 @@
 ---
+title: 在Linux上安装博德之门1&2的Mod
 date: 2024-12-09
 tags:
   - idea

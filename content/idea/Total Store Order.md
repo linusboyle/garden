@@ -1,4 +1,5 @@
 ---
+title: Total Store Order
 date: 2024-03-16
 tags:
   - idea

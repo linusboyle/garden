@@ -1,4 +1,5 @@
 ---
+title: A practitioner’s guide to reading programming languages papers
 date: 2020-01-01
 tag:
 - annotation

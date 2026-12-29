@@ -1,4 +1,5 @@
 ---
+title: Hosianna Mantra
 date: 2025-01-02
 release year: 1970
 tags:

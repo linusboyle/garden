@@ -1,4 +1,5 @@
 ---
+title: Overloading the encounter die
 date: 2020-01-01
 tag:
 - annotation

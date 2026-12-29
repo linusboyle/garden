@@ -1,4 +1,5 @@
 ---
+title: cegis2pro
 date: 2024-07-12
 tags:
   - idea

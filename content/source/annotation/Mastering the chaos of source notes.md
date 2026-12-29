@@ -1,4 +1,5 @@
 ---
+title: Mastering the chaos of source notes
 date: 2020-01-01
 tag:
 - annotation

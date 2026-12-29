@@ -1,4 +1,5 @@
 ---
+title: Lessons from PLI A Most Ambitious Programming Language – Communications of the ACM
 date: 2020-01-01
 tag:
 - annotation

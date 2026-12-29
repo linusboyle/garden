@@ -1,4 +1,5 @@
 ---
+title: The Purpose and Mechanics of Escape Analysis in the JVM
 date: 2020-01-01
 tag:
 - annotation

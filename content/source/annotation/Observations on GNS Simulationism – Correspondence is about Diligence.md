@@ -1,4 +1,5 @@
 ---
+title: Observations on GNS Simulationism – Correspondence is about Diligence
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: Top Tips for RPG Game Masters
 date: 2020-01-01
 tag:
 - annotation

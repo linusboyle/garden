@@ -1,4 +1,5 @@
 ---
+title: Sly Flourish's Guide to to Narrative Theater of the Mind Combat in the 5th Edition of Dungeons & Dragons
 date: 2020-01-01
 tag:
 - annotation

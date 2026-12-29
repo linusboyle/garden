@@ -1,4 +1,5 @@
 ---
+title: "[BLOG] Hex-crawls A Simple Guide"
 date: 2020-01-01
 tag:
 - annotation

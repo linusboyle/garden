@@ -1,4 +1,5 @@
 ---
+title: Verification Condition
 date: 2024-12-18
 tags:
   - idea

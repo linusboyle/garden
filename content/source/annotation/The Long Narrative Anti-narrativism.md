@@ -1,4 +1,5 @@
 ---
+title: The Long Narrative Anti-narrativism
 date: 2020-01-01
 tag:
 - annotation

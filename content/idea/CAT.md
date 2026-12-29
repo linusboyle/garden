@@ -1,4 +1,5 @@
 ---
+title: CAT
 date: 2024-11-28
 tags:
   - idea

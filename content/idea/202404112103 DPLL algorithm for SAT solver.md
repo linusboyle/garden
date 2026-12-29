@@ -1,4 +1,5 @@
 ---
+title: DPLL algorithm for SAT solver
 date: 2024-04-11
 tags:
   - idea

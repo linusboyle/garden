@@ -1,4 +1,5 @@
 ---
+title: All You Need Is SSH
 date: 2020-01-01
 tag:
 - annotation

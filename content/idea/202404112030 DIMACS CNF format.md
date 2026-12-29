@@ -1,4 +1,5 @@
 ---
+title: DIMACS CNF format
 date: 2024-04-11
 tags:
   - idea

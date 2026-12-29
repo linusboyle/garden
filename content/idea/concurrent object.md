@@ -1,4 +1,5 @@
 ---
+title: concurrent object
 date: 2024-08-04
 tags:
   - idea

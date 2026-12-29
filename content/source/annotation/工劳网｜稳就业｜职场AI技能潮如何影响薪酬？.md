@@ -1,4 +1,5 @@
 ---
+title: 工劳网｜稳就业｜职场AI技能潮如何影响薪酬？
 date: 2020-01-01
 tag:
 - annotation

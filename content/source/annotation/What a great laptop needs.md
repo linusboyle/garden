@@ -1,4 +1,5 @@
 ---
+title: What a great laptop needs
 date: 2020-01-01
 tag:
 - annotation

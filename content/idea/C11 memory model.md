@@ -1,4 +1,5 @@
 ---
+title: C11 memory model
 date: 2024-04-05
 tags:
   - idea

@@ -1,4 +1,5 @@
 ---
+title: Structera S Scaling the AI Memory Wall with CXL Switching
 date: 2020-01-01
 tag:
 - annotation

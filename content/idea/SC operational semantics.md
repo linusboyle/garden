@@ -1,4 +1,5 @@
 ---
+title: SC operational semantics
 date: 2024-03-16
 tags:
   - idea

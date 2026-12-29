@@ -1,4 +1,5 @@
 ---
+title: Zotero Blog » Blog Archive » Zotero 7 Zotero, redesigned
 date: 2020-01-01
 tag:
 - annotation

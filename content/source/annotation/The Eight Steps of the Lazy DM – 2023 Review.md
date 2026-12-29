@@ -1,4 +1,5 @@
 ---
+title: The Eight Steps of the Lazy DM – 2023 Review
 date: 2020-01-01
 tag:
 - annotation

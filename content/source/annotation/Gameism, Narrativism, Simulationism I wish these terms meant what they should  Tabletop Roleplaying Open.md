@@ -1,4 +1,5 @@
 ---
+title: Gameism, Narrativism, Simulationism I wish these terms meant what they should  Tabletop Roleplaying Open
 date: 2020-01-01
 tag:
 - annotation

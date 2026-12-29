@@ -1,4 +1,5 @@
 ---
+title: The Angry GM’s Tension Pool A Comprehensive, Definitive, Final Guide
 date: 2020-01-01
 tag:
 - annotation

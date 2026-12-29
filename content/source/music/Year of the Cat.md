@@ -1,4 +1,5 @@
 ---
+title: Year of the Cat
 date: 2025-12-28
 release year: 1976
 tags:

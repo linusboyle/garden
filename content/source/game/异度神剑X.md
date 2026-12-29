@@ -1,4 +1,5 @@
 ---
+title: 异度神剑X
 date: 2025-06-13
 release year:
 tags:

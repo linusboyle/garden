@@ -1,4 +1,5 @@
 ---
+title: Arbiter of Worlds
 date: 2025-06-27
 publish year:
 NoteIcon: book

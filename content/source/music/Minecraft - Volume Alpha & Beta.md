@@ -1,4 +1,5 @@
 ---
+title: Minecraft - Volume Alpha & Beta
 date: 2025-01-07
 release year: 2011
 tags:

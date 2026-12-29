@@ -1,4 +1,5 @@
 ---
+title: How Epistemic Collapse Looks from Inside
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: HAT trick representation invariant with symbolic finite automata
 date: 2024-11-28
 tags:
   - idea

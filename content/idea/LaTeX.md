@@ -1,4 +1,5 @@
 ---
+title: LaTeX
 date: 2024-12-11
 tags:
   - idea

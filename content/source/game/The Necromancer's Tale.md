@@ -1,4 +1,5 @@
 ---
+title: The Necromancer's Tale
 date: 2025-08-30
 release year:
 tags:

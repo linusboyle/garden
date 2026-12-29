@@ -1,4 +1,5 @@
 ---
+title: End Of The World
 date: 2025-01-02
 release year: 1969
 tags:

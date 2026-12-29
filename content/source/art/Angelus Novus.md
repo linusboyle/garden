@@ -1,4 +1,5 @@
 ---
+title: Angelus Novus
 date: 2026-11-25
 release year:
 tags:

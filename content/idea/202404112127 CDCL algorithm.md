@@ -1,4 +1,5 @@
 ---
+title: CDCL algorithm
 date: 2024-04-11
 tags:
   - idea

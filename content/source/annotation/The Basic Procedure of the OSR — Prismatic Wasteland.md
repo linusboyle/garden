@@ -1,4 +1,5 @@
 ---
+title: The Basic Procedure of the OSR — Prismatic Wasteland
 date: 2020-01-01
 tag:
 - annotation

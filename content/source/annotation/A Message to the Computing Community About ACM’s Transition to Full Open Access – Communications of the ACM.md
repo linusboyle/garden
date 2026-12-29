@@ -1,4 +1,5 @@
 ---
+title: A Message to the Computing Community About ACM’s Transition to Full Open Access – Communications of the ACM
 date: 2020-01-01
 tag:
 - annotation

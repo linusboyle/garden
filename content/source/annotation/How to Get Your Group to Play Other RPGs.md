@@ -1,4 +1,5 @@
 ---
+title: How to Get Your Group to Play Other RPGs
 date: 2020-01-01
 tag:
 - annotation

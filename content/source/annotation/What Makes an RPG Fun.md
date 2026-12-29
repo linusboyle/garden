@@ -1,4 +1,5 @@
 ---
+title: What Makes an RPG Fun
 date: 2020-01-01
 tag:
 - annotation

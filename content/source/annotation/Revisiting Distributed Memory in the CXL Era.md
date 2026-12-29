@@ -1,4 +1,5 @@
 ---
+title: Revisiting Distributed Memory in the CXL Era
 date: 2020-01-01
 tag:
 - annotation

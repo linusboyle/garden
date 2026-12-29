@@ -1,4 +1,5 @@
 ---
+title: My Album of the Year 2024
 date: 2024-10-30
 tags:
   - idea

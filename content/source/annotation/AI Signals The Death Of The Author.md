@@ -1,4 +1,5 @@
 ---
+title: AI Signals The Death Of The Author
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: 如何遊玩 PbtA：給玩家的建議
 date: 2020-01-01
 tag:
 - annotation

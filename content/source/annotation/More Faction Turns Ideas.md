@@ -1,4 +1,5 @@
 ---
+title: More Faction Turns Ideas
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: Avoid NPC Betrayal
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: Break and Prevent the Boredom Spiral
 date: 2020-01-01
 tag:
 - annotation

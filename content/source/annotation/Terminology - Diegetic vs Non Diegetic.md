@@ -1,4 +1,5 @@
 ---
+title: Terminology - Diegetic vs Non Diegetic
 date: 2020-01-01
 tag:
 - annotation

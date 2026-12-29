@@ -1,4 +1,5 @@
 ---
+title: The Tyranny of the Grid
 date: 2020-01-01
 tag:
 - annotation

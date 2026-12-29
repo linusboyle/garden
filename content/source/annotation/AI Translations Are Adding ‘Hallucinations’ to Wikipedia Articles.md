@@ -1,4 +1,5 @@
 ---
+title: AI Translations Are Adding ‘Hallucinations’ to Wikipedia Articles
 date: 2020-01-01
 tag:
 - annotation

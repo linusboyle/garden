@@ -1,4 +1,5 @@
 ---
+title: The Coming AI Revolution in Distributed Systems
 date: 2020-01-01
 tag:
 - annotation

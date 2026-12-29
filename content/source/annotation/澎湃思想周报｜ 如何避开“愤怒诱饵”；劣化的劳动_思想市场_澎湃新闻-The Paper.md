@@ -1,4 +1,5 @@
 ---
+title: 澎湃思想周报｜ 如何避开“愤怒诱饵”；劣化的劳动_思想市场_澎湃新闻-The Paper
 date: 2020-01-01
 tag:
 - annotation

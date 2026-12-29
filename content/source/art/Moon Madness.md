@@ -1,4 +1,5 @@
 ---
+title: Moon Madness
 date: 2025-11-30
 release year: 1982
 tags:

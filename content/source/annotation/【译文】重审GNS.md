@@ -1,4 +1,5 @@
 ---
+title: 【译文】重审GNS
 date: 2020-01-01
 tag:
 - annotation

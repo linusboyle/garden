@@ -1,4 +1,5 @@
 ---
+title: Obsidian for TTRPG
 date: 2024-08-25
 tags:
   - idea

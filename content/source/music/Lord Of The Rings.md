@@ -1,4 +1,5 @@
 ---
+title: Lord Of The Rings
 date: 2025-01-02
 release year: 1970
 tags:

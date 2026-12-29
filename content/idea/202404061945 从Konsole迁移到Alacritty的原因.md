@@ -1,4 +1,5 @@
 ---
+title: 从Konsole迁移到Alacritty的原因
 date: 2024-04-06
 tags:
   - idea

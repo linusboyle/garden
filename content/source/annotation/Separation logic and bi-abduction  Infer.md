@@ -1,4 +1,5 @@
 ---
+title: Separation logic and bi-abduction  Infer
 date: 2020-01-01
 tag:
 - annotation

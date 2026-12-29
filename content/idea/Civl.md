@@ -1,4 +1,5 @@
 ---
+title: Civl
 date: 2025-01-12
 tags:
   - idea

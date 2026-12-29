@@ -1,4 +1,5 @@
 ---
+title: persistent invariant
 date: 2024-12-01
 tags:
   - idea

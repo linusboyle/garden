@@ -1,4 +1,5 @@
 ---
+title: The Basis of the Game is Making Decisions
 date: 2020-01-01
 tag:
 - annotation

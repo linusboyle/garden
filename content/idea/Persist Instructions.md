@@ -1,4 +1,5 @@
 ---
+title: Persist Instructions
 date: 2024-07-18
 tags:
   - idea

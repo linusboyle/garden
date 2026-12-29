@@ -1,4 +1,5 @@
 ---
+title: coherence memory model
 date: 2024-04-05
 tags:
   - idea

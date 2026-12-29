@@ -1,4 +1,5 @@
 ---
+title: Text is king
 date: 2020-01-01
 tag:
 - annotation

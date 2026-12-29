@@ -1,4 +1,5 @@
 ---
+title: Moonmadness
 date: 2025-02-04
 release year: 1976
 tags:

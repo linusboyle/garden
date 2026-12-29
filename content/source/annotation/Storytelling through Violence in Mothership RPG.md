@@ -1,4 +1,5 @@
 ---
+title: Storytelling through Violence in Mothership RPG
 date: 2020-01-01
 tag:
 - annotation

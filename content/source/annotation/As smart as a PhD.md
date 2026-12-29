@@ -1,4 +1,5 @@
 ---
+title: As smart as a PhD
 date: 2020-01-01
 tag:
 - annotation

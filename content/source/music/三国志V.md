@@ -1,4 +1,5 @@
 ---
+title: 三国志V
 date: 2025-01-15
 release year: 1995
 tags:

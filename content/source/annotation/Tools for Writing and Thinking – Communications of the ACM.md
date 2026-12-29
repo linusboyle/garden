@@ -1,4 +1,5 @@
 ---
+title: Tools for Writing and Thinking – Communications of the ACM
 date: 2020-01-01
 tag:
 - annotation

@@ -1,4 +1,5 @@
 ---
+title: Avernum 1
 date: 2026-02-21
 release year:
 tags:

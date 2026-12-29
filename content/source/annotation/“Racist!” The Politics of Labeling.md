@@ -1,4 +1,5 @@
 ---
+title: “Racist!” The Politics of Labeling
 date: 2020-01-01
 tag:
 - annotation
